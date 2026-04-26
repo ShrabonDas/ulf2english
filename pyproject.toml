@@ -1,0 +1,18 @@
+[project]
+name = "ulf2english"
+version = "0.1.0"
+description = "ULF to English surface form generator — Python port"
+requires-python = ">=3.12"
+dependencies = [
+    "ulf-lib-python",
+    "ttt-py",
+    "pattern",
+    "nltk",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["ulf2english"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

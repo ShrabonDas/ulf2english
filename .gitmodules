@@ -1,0 +1,3 @@
+[submodule "repos/ulf2english"]
+	path = repos/ulf2english
+	url = https://github.com/genelkim/ulf2english.git
