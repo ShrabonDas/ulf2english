@@ -1,1 +1,4 @@
-"""ulf2english — Python port of the ulf2english Lisp library."""
+"""ulf2english — ULF to English surface form generator."""
+from .core import ulf2english
+
+__all__ = ['ulf2english']
